@@ -1,0 +1,3 @@
+STUDENT_NAME = "Мартинюк Софія"
+GROUP_NAME = "КБ-209"
+VARIANT_NUMBER = 12
