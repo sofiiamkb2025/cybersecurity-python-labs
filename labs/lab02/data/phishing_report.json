@@ -1,0 +1,92 @@
+[
+    {
+        "email_id": 1,
+        "sender": "HR Department <hr@example.com>",
+        "return_path": "<hr@example.com>",
+        "reply_to": "hr@example.com",
+        "subject": "Updated holiday policy",
+        "mismatches": [],
+        "found_stopwords": [],
+        "hop_count": 2,
+        "risk_score": 0,
+        "status": "LOW RISK"
+    },
+    {
+        "email_id": 2,
+        "sender": "Security Team <security@example.com>",
+        "return_path": "<bounce@mailer.example.com>",
+        "reply_to": "support@evil-example.invalid",
+        "subject": "URGENT: Verify your account immediately",
+        "mismatches": [
+            "From vs Return-Path (example.com != mailer.example.com)",
+            "From vs Reply-To (example.com != evil-example.invalid)"
+        ],
+        "found_stopwords": [
+            "URGENT",
+            "VERIFY YOUR ACCOUNT"
+        ],
+        "hop_count": 3,
+        "risk_score": 70,
+        "status": "CRITICAL PHISHING SUSPECT"
+    },
+    {
+        "email_id": 3,
+        "sender": "Finance <finance@example.com>",
+        "return_path": "<finance@example.com>",
+        "reply_to": "finance@example.com",
+        "subject": "Invoice for September",
+        "mismatches": [],
+        "found_stopwords": [],
+        "hop_count": 1,
+        "risk_score": 0,
+        "status": "LOW RISK"
+    },
+    {
+        "email_id": 4,
+        "sender": "IT Helpdesk <helpdesk@example.com>",
+        "return_path": "<notifications@updates.example.invalid>",
+        "reply_to": "password-reset@updates.example.invalid",
+        "subject": "Password expired - reset now",
+        "mismatches": [
+            "From vs Return-Path (example.com != updates.example.invalid)",
+            "From vs Reply-To (example.com != updates.example.invalid)"
+        ],
+        "found_stopwords": [
+            "PASSWORD EXPIRED",
+            "RESET NOW"
+        ],
+        "hop_count": 4,
+        "risk_score": 90,
+        "status": "CRITICAL PHISHING SUSPECT"
+    },
+    {
+        "email_id": 5,
+        "sender": "CEO Office <ceo@example.com>",
+        "return_path": "<ceo@example.com>",
+        "reply_to": "ceo@example.com",
+        "subject": "Meeting agenda for Monday",
+        "mismatches": [],
+        "found_stopwords": [],
+        "hop_count": 1,
+        "risk_score": 0,
+        "status": "LOW RISK"
+    },
+    {
+        "email_id": 6,
+        "sender": "Payroll <payroll@example.com>",
+        "return_path": "<payroll@billing-example.invalid>",
+        "reply_to": "payroll@billing-example.invalid",
+        "subject": "CONFIDENTIAL: payment required today",
+        "mismatches": [
+            "From vs Return-Path (example.com != billing-example.invalid)",
+            "From vs Reply-To (example.com != billing-example.invalid)"
+        ],
+        "found_stopwords": [
+            "PAYMENT REQUIRED",
+            "CONFIDENTIAL"
+        ],
+        "hop_count": 1,
+        "risk_score": 70,
+        "status": "CRITICAL PHISHING SUSPECT"
+    }
+]
